@@ -1,0 +1,13 @@
+<main class="main">
+    <app-pokemon-list 
+        title="All Pokemon"
+        [pokeList]="all"
+        (pokeClick)="onPokeClick($event)"
+    ></app-pokemon-list>
+
+    <app-pokemon-list 
+        title="Caught Pokemon"
+        [pokeList]="caught"
+        (pokeClick)="onPokeClick($event)"
+    ></app-pokemon-list>
+</main>

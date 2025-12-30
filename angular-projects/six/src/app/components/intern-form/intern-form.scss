@@ -1,0 +1,24 @@
+.intern-form {
+    display: grid;
+    gap: 1rem;
+
+    form {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(2, 1fr);
+
+        .action {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .form-group {
+            input {
+                width: 100%;
+                padding: 0.25rem;
+                border: thin solid #8697C4;
+                border-radius: 4px;
+            }
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "rootDir": "./",
+    "types": [],
+    "outDir": "./dist",
+    "target": "es2024",
+    "module": "nodenext",
+    "strict": true,
+    "noEmitOnError": true,
+    "incremental": true,
+    "skipLibCheck": true
+  },
+  "exclude": ["dist", "node_modules"]
+}

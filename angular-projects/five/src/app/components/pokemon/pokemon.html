@@ -1,0 +1,10 @@
+<div class="pokemon">
+    @if(pokemon().isCaught) {
+        <span (click)="arrowClicked()" class="arrow">&larr;</span>
+    }
+    <span>{{ pokemon().name }}</span>
+
+    @if(!pokemon().isCaught) {
+        <span (click)="arrowClicked()" class="arrow">&rarr;</span>
+    }
+</div>

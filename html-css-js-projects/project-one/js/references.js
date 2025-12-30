@@ -1,0 +1,10 @@
+export const addInternBtn = document.getElementById("add-intern-btn");
+export const internDetailModal = document.getElementById("intern-details-modal");
+export const allCloseBtns = document.getElementsByClassName("close-modal");
+export const internDetailsForm = document.getElementById("intern-details-form");
+export const internRows = document.getElementById("intern-rows");
+export const deleteInternModal = document.getElementById("delete-intern-modal");
+export const deleteInternBtn = document.getElementById("delete-intern-btn");
+export const cancelDeleteBtn = document.getElementById("cancel-delete-btn");
+export const internScoreModal = document.getElementById("intern-scores-modal");
+export const internScoreForm = document.getElementById("intern-scores-form");

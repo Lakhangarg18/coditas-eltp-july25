@@ -1,0 +1,16 @@
+.InternForm {
+    display: grid;
+    gap: 1rem;
+
+    .Form {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+
+        .Submit {
+            grid-column-start: 2;
+            display: flex;
+            justify-content: flex-end;
+        }
+    }
+}

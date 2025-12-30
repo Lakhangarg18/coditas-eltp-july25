@@ -1,0 +1,22 @@
+@mixin Button($background, $border) {
+    background-color: $background;
+    color: $border;
+    padding: 0.5rem 1.25rem;
+    border: thin solid $border;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+        color: $background;
+        border: thin solid $background;
+        background-color: $border;
+    }
+}
+
+.primary {
+    @include Button(#EDE8F5, #3D52A0)
+}
+
+.secondary {
+    @include Button(#3D52A0, #EDE8F5)
+}

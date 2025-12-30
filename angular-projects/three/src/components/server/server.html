@@ -1,0 +1,15 @@
+<div class="server">
+    <h2>{{name}}</h2>
+    <div class="pill">
+        <!-- incorrect way of doing it -->
+        <!-- <span [class]="isOn? 'on' : 'off' ">{{ isOn ? "ON" : "OFF" }}</span> -->
+
+        <span [ngClass]="{ 
+            on: isOn, 
+            off: !isOn,
+            dummy: 5 === 5
+        }" >{{ isOn ? "ON" : "OFF" }}</span>
+    </div>
+
+    <button (click)="toggleStatus()">Toggle Status</button>
+</div>

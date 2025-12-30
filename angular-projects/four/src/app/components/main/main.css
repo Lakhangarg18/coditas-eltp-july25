@@ -1,0 +1,12 @@
+.Main {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.friend {
+    border: thin solid #ccc;
+    border-radius: 4px;
+    padding: 1rem;
+}

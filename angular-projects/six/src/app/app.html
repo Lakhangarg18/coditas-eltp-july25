@@ -1,0 +1,13 @@
+<div class="container">
+    <app-header (onAddIntern)="displayRegisterModal()"></app-header>
+    <app-main [interns]="interns()"></app-main>
+
+    @if(showRegisterModal()) {
+        <app-modal>
+            <app-intern-form 
+                title="Register Intern"
+                (save)="addIntern($event)"
+            ></app-intern-form>
+        </app-modal>
+    }
+</div>

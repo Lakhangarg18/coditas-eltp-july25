@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100svh;
+    display: flex;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    padding: 1rem;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    padding: 1rem;
+    background-color: #b4c6ff;
+    border: thin solid;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.child {
+    padding: 0.5rem;
+    border: thin solid;
+    /* flex-shrink: 1; */
+    /* flex-grow: 0; */
+    /* flex-basis: auto; */
+    /* flex: 0 1 150px; */
+    /* flex-grow: 1; */
+    /* flex-basis: calc(50% - 0.5rem); */
+    flex: 1;
+}

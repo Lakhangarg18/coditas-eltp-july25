@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Manager</title>
+
+    <link rel="stylesheet" href="./css/theme.css">
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <script type="module" src="./js/index.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <h1>Internship Manager</h1>
+
+        <button id="add-intern-btn" class="btn-primary">Add</button>
+    </header>
+
+    <main class="main">
+
+        <div class="table">
+            <div class="table-container">
+
+                <table class="intern-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Average Score</th>
+                            <th>Mentor</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="intern-rows">
+                        <tr>
+                            <td>Aniruddha Gohad</td>
+                            <td>5</td>
+                            <td>Aniruddha Gohad</td>
+                            <td>
+                                <button class="btn-primary">Add Score</button>
+                                <button class="btn-primary">Edit</button>
+                                <button class="btn-secondary">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+            <div class="pagination">
+                <span>&lt;</span>
+                <select>
+                    <option value="10">10</option>
+                    <option value="20">20</option>
+                    <option value="30">30</option>
+                </select>
+                <span>&gt;</span>
+            </div>
+        </div>
+
+    </main>
+
+    <aside>
+        <div id="delete-intern-modal" class="modal-backdrop delete-intern-modal">
+            <div class="modal">
+                <span class="close-modal">x</span>
+                <div class="delete-intern-container">
+                    <h2>Are you sure you want to delete?</h2>
+                    <div>
+                        <button id="cancel-delete-btn" class="btn-secondary">No</button>
+                        <button id="delete-intern-btn" class="btn-primary">Yes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="intern-details-modal" class="modal-backdrop intern-details-modal">
+            <div class="modal">
+                <span class="close-modal">x</span>
+
+                <h2>User Details</h2>
+
+                <form id="intern-details-form" class="intern-details-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Intern Name here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="surname" placeholder="Intern surname here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="mentor" placeholder="Intern mentor here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="track" placeholder="Intern track here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="seat" placeholder="Intern seat here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="employee_id" placeholder="Intern employee id here...">
+                    </div>
+
+                    <div></div>
+
+                    <div class="form-group-btn">
+                        <button class="btn-secondary">Reset</button>
+                        <button class="btn-primary">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div id="intern-scores-modal" class="modal-backdrop intern-scores-modal">
+            <div class="modal">
+                <span class="close-modal">x</span>
+
+                <h2>Intern Scores</h2>
+
+                <form id="intern-scores-form" class="intern-scores-form">
+                    <div class="form-group">
+                        <input type="number" name="logic" placeholder="Intern logic here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="number" name="grasping" placeholder="Intern grasping here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="number" name="communication" placeholder="Intern communication here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="number" name="assignments" placeholder="Intern assignments here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="number" name="problem_solving" placeholder="Intern problem solving here...">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="number" name="proactiveness" placeholder="Intern proactiveness here...">
+                    </div>
+
+                    <div></div>
+
+                    <div class="form-group-btn">
+                        <button class="btn-secondary">Reset</button>
+                        <button class="btn-primary">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </aside>
+</body>
+</html>

@@ -1,0 +1,92 @@
+body {
+    min-height: 100vh;
+    display: grid;
+
+    grid-template-rows: auto 1fr;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+
+    padding: 0.75rem 1rem;
+    border-bottom: thin solid #ccc;
+}
+
+.main {
+    background-color: #f8faff;
+    padding: 1rem;
+    display: flex;
+}
+
+.table {
+    flex: 1;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 0px 0px 8px 2px #ccc;
+    display: grid;
+    grid-template-rows: 1fr auto;
+}
+
+.table-container {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.intern-table {
+    width: 100%;
+}
+
+.intern-table tr {
+    border-bottom: thin solid #ccc;
+}
+
+.intern-table th {
+    position: sticky;
+    top: 1px;
+}
+
+.intern-table th, .intern-table td {
+    padding: 0.5rem;
+    background-color: #ccc;
+    width: 25%;
+}
+
+.intern-table td {
+    background-color: white;
+    text-align: center;
+    border-bottom: thin solid #ccc;
+}
+
+.pagination {
+    padding: 1rem;
+    background-color: #ccc;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.delete-intern-modal,
+.intern-details-modal,
+.intern-scores-modal {
+    display: none;
+}
+
+.delete-intern-container div {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: end;
+    gap: 1rem;
+}
+
+.intern-details-form,
+.intern-scores-form {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+

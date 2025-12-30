@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 4px;
+}
+
+.section {
+    padding: 8px;
+    border: thin solid #ccc;
+    margin: 4px 0;
+}
+
+.item {
+    background-color: #ccc;
+    padding: 8px;
+    margin: 4px 0px;
+}
+
+.block {
+    display: block;
+}
+
+.inline {
+    padding: 0 4px;
+    margin: 0px 4px;
+    display: inline;
+}
+
+.inline-block {
+    width: 100px;
+    display: inline-block;
+}
+
+.none {
+    display: none;
+}
+
+.hidden {
+    visibility: hidden;
+}

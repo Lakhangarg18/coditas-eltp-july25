@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100svh;
+    background-color: red;
+    border: thin solid;
+}
+
+.p2 {
+    /* BAD IDEA */
+    /* font-size: 32px; */
+    /* font-size: 50%; */
+    font-size: -0.5em;
+    /* 48 * 3 = 144px */
+}
+
+.p3 {
+    margin: 1rem;
+    padding: 0.75rem 1rem;
+    border: thin solid;
+    border-radius: 4px;
+}
+

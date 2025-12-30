@@ -1,0 +1,15 @@
+import express from "express";
+import { registerMiddlewares } from "./routes/routes.js";
+import { connectToPostgres } from "./connections/pg.connection.js";
+export const startServer = async ()=>{
+    try {
+        const app = express();
+        await connectToPostgres();
+        registerMiddlewares(app);
+        const { PORT } = process.env;
+        app.listen(PORT, ()=>console.log(`SERVER STARTED FROM ${PORT}`));
+    } catch (e) {
+        console.log('COULD NOT START SERVER');
+        process.exit(1);
+    }
+};

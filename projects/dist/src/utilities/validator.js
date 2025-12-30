@@ -1,0 +1,19 @@
+const validateSchema = (part)=>(schema)=>async (req, res, next)=>{
+            try {
+                const result = await schema.safeParseAsync(req[part]);
+                if (result.success) {
+                    return next();
+                }
+                if (result.error) {
+                    next({
+                        statusCode: 400,
+                        message: `${result.error.issues[0].path}: ${result.error.issues[0].message}`
+                    });
+                }
+            } catch (e) {
+                throw e;
+            }
+        };
+export const body = validateSchema("body");
+export const query = validateSchema("query");
+export const params = validateSchema("params");

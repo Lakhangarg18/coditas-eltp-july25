@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    padding: 8px 32px;
+    box-shadow: 0px 0px 8px 2px #ccc;
+}
+
+.menu {
+    position: relative;
+    display: inline-block;
+    padding: 8px;
+    border: thin solid;
+    border-radius: 4px;
+}
+
+.menu::after {
+    content: '';
+    border: 8px solid transparent;
+    border-top-color: black;
+    position: absolute;
+    top: 100%;
+    left: calc(50% - 8px);
+    display: none;
+}
+
+.options {
+    background-color: white;
+    position: absolute;
+    width: 200%;
+    border: thin solid;
+    
+    left: 50%;
+    top: calc(100% + 8px);
+    transform: translate(-50%, 0);
+
+    display: none;
+}
+
+.menu:hover .options, .menu:hover::after {
+    display: block;
+}
+
+.option {
+    cursor: pointer;
+    padding: 8px;
+    border-bottom: thin solid #ccc;
+}
+
+.option:hover {
+    background-color: #ccc;
+}

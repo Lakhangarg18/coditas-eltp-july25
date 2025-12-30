@@ -1,0 +1,67 @@
+/* selector => identifier to select of group elements */
+#id {
+    color: red;
+}
+
+.class {
+    color: blue;
+}
+
+div {
+    color: green;
+}
+
+p {
+    /* color: yellow; */
+}
+
+/* combinator */
+div p {
+    /* color: purple; */
+}
+
+/* NEVER DO THIS */
+.one.two.three.four.five.six.seven.eight.nine.ten.eleven {
+    /* color: purple */
+}
+
+#id.class{
+    color: darkgreen;
+}
+
+p#id.class
+
+#one {
+    color: black;
+}
+
+/* p tag inside of an element with id=id */
+/* space defines 'all children of whatever nesting' of <selector> */
+#one p {
+    color: maroon;
+}
+
+#id:has(p) {
+    color: aqua;
+}
+
+/* > IMMEDIATE child */
+#one > p {
+    color: magenta;
+}
+
+/* + first next sibling */
+#one + main {
+    background-color: chocolate;
+}
+
+/* ~ all next siblings */
+#one ~ main {
+    background-color: blueviolet;
+    background-color: black;
+}
+
+#one main {
+    background-color: crimson;
+}
+

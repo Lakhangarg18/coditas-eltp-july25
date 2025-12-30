@@ -1,0 +1,26 @@
+<div class="intern-form">
+    <h2>{{ title() }}</h2>
+    <form (submit)="onSave($event)">
+        <div class="form-group">
+            <input type="text" placeholder="name here" name="name">
+        </div>
+
+        <div class="form-group">
+            <input type="email" placeholder="email here" name="email">
+        </div>
+
+        <div class="form-group">
+            <input type="text" placeholder="age here" name="age">
+        </div>
+
+        <div class="form-group">
+            <input type="password" placeholder="password here" name="password">
+        </div>
+
+        <div></div>
+
+        <div class="form-group action">
+            <app-button [primary]="true">Submit</app-button>
+        </div>
+    </form>
+</div>

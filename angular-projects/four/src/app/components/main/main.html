@@ -1,0 +1,15 @@
+<main class="Main">
+    <!-- @for -->
+
+    @for (friend of friends; track friend.id) {
+        @if (friend.age < 24) { 
+            <app-friend class="friend" [name]="friend.name" [age]="friend.age"></app-friend>
+        }
+    }
+
+        <!-- *ngFor directive -->
+        <!-- CANNOT HAVE 2 structural directives together -->
+        <!-- <div *ngFor="let friend of friends">
+            <app-friend *ngIf="friend.age<24" [name]="friend.name"></app-friend>
+        </div> -->
+</main>

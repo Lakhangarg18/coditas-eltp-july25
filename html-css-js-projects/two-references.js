@@ -1,0 +1,1 @@
+export const userForm = document.getElementById('user-form');

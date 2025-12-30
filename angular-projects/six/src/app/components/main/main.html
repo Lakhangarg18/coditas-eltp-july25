@@ -1,0 +1,27 @@
+<main class="main">
+    <div class="table-container">
+        <table class="intern-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Age</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (intern of interns(); track intern.id) {
+                    <tr>
+                        <td>{{intern.name}}</td>
+                        <td>{{intern.email}}</td>
+                        <td>{{intern.age}}</td>
+                        <td class="action-cell">
+                            <app-button [primary]="true">Edit</app-button>
+                            <app-button [secondary]="true">Delete</app-button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</main>

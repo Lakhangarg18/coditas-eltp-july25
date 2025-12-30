@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex {
+    display: flex;
+    padding: 1rem 1rem;
+    margin: 0.5rem;
+    background-color: tomato;
+    height: 50vh;
+    gap: 1rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.children {
+    padding: 1rem;
+    background-color: beige;
+    border: thin solid;
+}

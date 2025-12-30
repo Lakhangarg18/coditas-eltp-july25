@@ -1,0 +1,25 @@
+.pokemon {
+    background-color: #FFFFFF;
+    color: #1A202C;
+    border: thin solid #3300ff;
+    border-radius: 4px;
+    padding: 0.5rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .arrow {
+        border: thin solid #3300ff;
+        background-color: white;
+        color: #3300ff;
+        border-radius: 50%;
+        padding: 0.5rem;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #3300ff;
+            color: white;
+        }
+    }
+}

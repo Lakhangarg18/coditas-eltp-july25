@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+}
+
+.header, footer {
+    background-color: beige;
+    /* padding: 1px; */
+    /* border: 1px solid black; */
+}
+
+h1 {
+    margin: 8px;
+}
+
+span {
+    padding: 1px;
+}

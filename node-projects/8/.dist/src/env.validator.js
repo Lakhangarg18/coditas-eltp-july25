@@ -1,0 +1,19 @@
+import { config } from "dotenv";
+import { z } from "zod";
+const envSchema = z.object({
+    PORT: z.coerce.number(),
+    DB_NAME: z.string(),
+    DB_USERNAME: z.string(),
+    DB_PASSWORD: z.string()
+});
+export const setupEnv = ()=>{
+    try {
+        config();
+        envSchema.parse(process.env);
+    } catch (e) {
+        console.log(e);
+        throw {
+            message: 'ENVIRONMENT VARIABLES NOT DECLARED CORRECTLY'
+        };
+    }
+};

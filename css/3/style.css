@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.content {
+    background-color: red;
+    /* no effect on inline elements */
+    /* DO NOT USE HEIGHT ATTT ALLLLLLLLLLLL */
+    height: 100px;
+    width: 100px;
+}
+
+.padding {
+    background-color: teal;
+    /*       ALL SIDES */
+    
+    padding: 8px;
+    /*       TOP RGT  BTM  LFT */
+    /* padding: 8px 10px 12px; */
+    /*       TB   LR */
+    /* padding: 10px 20px; */
+
+    /* padding-top: 8px;
+    padding-right: 15px;
+    padding-bottom: 2px;
+    padding-left: 60px; */
+
+    /* 
+        padding top and bottom on inline elements should not be applied 
+        because the padding top and bottom will out grow and overlap other elements
+    */
+}
+
+span.padding {
+    background-color: red;
+}
+
+.border {
+    padding: 8px;
+    /* border: 2px solid blue;
+    border: thin dashed red;
+    border: thick dotted green;
+    border: medium groove yellow;    */
+    border-bottom: thin solid red;
+    border-top: thick groove green;
+
+    border-radius: 5px;
+    /* not going down the rabbit hole of border-radius */
+}

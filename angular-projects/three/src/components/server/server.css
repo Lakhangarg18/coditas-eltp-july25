@@ -1,0 +1,19 @@
+.server {
+    display: grid;
+}
+
+.pill {
+    padding: 0.5rem;
+}
+
+.on {
+    padding: 0.25rem;
+    background-color: green;
+    border-radius: 20px;
+}
+
+.off {
+    padding: 0.25rem;
+    background-color: red;
+    border-radius: 20px;
+}

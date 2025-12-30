@@ -1,0 +1,9 @@
+<div class="pokemon-list">
+    <h2>{{ title() }}</h2>
+    @for (pokemon of pokeList(); track pokemon.id) {
+        <app-pokemon 
+            [pokemon]="pokemon"
+            (pokeClick)="onPokeClick($event)"
+        ></app-pokemon>
+    }
+</div>

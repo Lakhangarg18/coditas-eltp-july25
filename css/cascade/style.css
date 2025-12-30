@@ -1,0 +1,15 @@
+p {
+    color: blue;
+}
+
+.paragraph {
+    color: pink;
+}
+
+#div1 {
+    background-color: red;
+}
+
+div.div1 {
+    background-color: blue;
+}
